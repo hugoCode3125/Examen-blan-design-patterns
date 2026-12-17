@@ -1,0 +1,10 @@
+target/
+out/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Sorties générées du rapport
+rapport/rapport.html
